@@ -1847,7 +1847,7 @@ section.maincontects {
 }
 .video-box iframe {
     width: 100%;
-    height: 430px;
+    height: 510px;
 }
 .contact-main-inner-area .contact-header .number-address-area .phone-number .content {
   margin-left: 16px;
@@ -4403,7 +4403,7 @@ background-color: #a1c60830;
 
 .testimonial-text {
   color: var(--Black);
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 400;
   line-height: 1.5;
   margin-bottom: 10px;
@@ -4494,7 +4494,7 @@ background-color: #a1c60830;
 @media (max-width: 767px) {
 
   .founder-section {
-    padding: 30px 16px;
+    padding: 30px 0px;
   }
 
   .founder-container {
@@ -5032,11 +5032,11 @@ background-color: #a1c60830;
     gap: 60px;
   }
 
-  .dev-zig-content-outer {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 80px;
-  }
+.dev-zig-content-outer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 70px 15px;
+    }
 
   .dev-zig-content-inner {
     width: 100%;
