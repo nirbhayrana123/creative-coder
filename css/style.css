@@ -1329,13 +1329,12 @@ img.tp-hero-bottom-shape {
 }
 
 .websitelogo-section {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-top: 1px solid #03030324;
-  border-bottom: 1px solid #03030324;
-  padding: 50px 0px 15px 0px;
-  ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0px 15px 0px;
+    border-top: 1.5px dashed #bdbdb5;
+    border-bottom: 1.5px dashed #bdbdb5;
 }
 
 .tp-brand-customer-wrap {
@@ -1348,11 +1347,11 @@ img.tp-hero-bottom-shape {
 }
 
 .tp-brand-customer {
-  border: 1px solid #03030324;
-  border-radius: 100px;
-  padding: 6px 35px;
-  display: inline-block;
-  background-color: var(--White);
+    border-radius: 100px;
+    padding: 6px 35px;
+    display: inline-block;
+    background-color: var(--White);
+    border: 1.5px dashed #bdbdb5;
 }
 
 .websitelogo-section img {
@@ -2738,11 +2737,10 @@ section.detailperalex {
 }
 
 .bs-project-info .skills-row span {
-  background-color: #0026fa08;
-  border: 1px solid #5573db4d;
-  color: #545454;
+    background-color: #e7e7e766;
+    border: 1px solid #9da0ab4d;
+    color: #545454;
 }
-
 .bs-project-info h3 {
   font-size: 32px;
   color: var(--Dark_Black);
