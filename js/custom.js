@@ -374,6 +374,7 @@ jQuery(function ($) {
   });
 
 });
+
 jQuery(document).ready(function($){
 
     var owl = $('.testimonial-slider');
@@ -388,11 +389,11 @@ jQuery(document).ready(function($){
         smartSpeed:800
     });
 
-    // 👉 ORIGINAL TOTAL (Clones ignore karega)
+ 
     var totalItems = owl.find('.owl-item:not(.cloned)').length;
     $('#total').text(("0" + totalItems).slice(-2));
 
-    // 👉 Slide Change
+ 
     owl.on('changed.owl.carousel', function(event){
 
         var current = event.item.index - event.relatedTarget._clones.length / 2;
@@ -411,11 +412,11 @@ jQuery(document).ready(function () {
 
   $('.faq-question').click(function () {
 
-    // Close other open accordions
+    
     $('.faq-item').not($(this).parent()).removeClass('active')
       .find('.faq-answer').slideUp(300);
 
-    // Toggle current
+    
     $(this).parent().toggleClass('active');
     $(this).next('.faq-answer').slideToggle(300);
   });
@@ -468,6 +469,9 @@ $('.portfoliosweblist').owlCarousel({
           }
       
 })
+
+ 
+
 AOS.init(
   {
     duration: 1200,
